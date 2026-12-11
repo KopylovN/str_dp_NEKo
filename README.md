@@ -10,14 +10,24 @@
 Формат - Streamlit + реальные FASTA NCBI
 
 ## Установка и запуск
+
+```bash 
+
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 pytest -q
 streamlit run app.py                                # http://localhost:8501
 
+```
+
 ## Бенчмарки
+
+```bash
+
 python scripts/run_benchmarks.py --preset quick --repeats 5   # ~2–4 мин
 python scripts/run_benchmarks.py --preset full  --repeats 5   # ~10–15 мин, L до 3000
+
+```
 
 Сырые данные: `results/*.csv`, интерактивные графики: `results/figures/*.html`
 
